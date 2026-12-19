@@ -1,2 +1,16 @@
-# outline-free-subject-flat-color
-A food illustration skill for transparent-background flat-color artwork with 2–6 colors, clean shapes, and no texture, highlights, or shadows.
+ # 食物透明底色块插画
+
+ 一个用于生成食物、饮品和甜点插画的 Codex skill。
+
+ ## 风格特点
+
+ - 透明背景，保留指定的食物和必要容器
+ - 使用 2–4 种协调的食材颜色
+ - 大块纯色平涂，无描边、纹理、阴影或高光
+ - 近似对称的杯子、盘碗等部件整理为完全对称
+
+ ## 使用
+
+ 将整个文件夹放入支持 Codex skill 的目录，或在生成任务中提供 SKILL.md 作为指导，并附上食物参考图。
+
+ 具体规则见 [SKILL.md](SKILL.md)。
