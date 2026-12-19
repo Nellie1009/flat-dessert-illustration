@@ -1,6 +1,6 @@
 ---
 name: outline-free-subject-flat-color
-description: Use when 用户要求根据照片或文字生成食物、饮品或甜点的透明底无描边平涂插画，适合用 2–4 种实色概括主体。
+description: Use when 用户要求根据照片或文字生成食物、饮品或甜点的透明底无描边平涂插画，适合用 2–6 种实色概括主体。
 ---
 
 # 透明底食物色块插画
